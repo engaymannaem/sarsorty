@@ -1,0 +1,6 @@
+{
+  "name": "بيننا — مساحتنا الخاصة",
+  "description": "مساحة خاصة آمنة لشات الثنائي، الستوريز، الفويسات، الكاميرا، الصور والفيديوهات، والاستيكرات بكودين فقط.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
